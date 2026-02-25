@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>FreeFolio - Freelancer Portfolio</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <style>
+        :root {
+            --primary-color: #ff69b4;
+            --primary-light: #ffe6f0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .bg-primary {
+            background-color: var(--primary-color) !important;
+        }
+
+        .text-primary {
+            color: var(--primary-color) !important;
+        }
+
+        .btn-outline-primary {
+            border-color: var(--primary-color) !important;
+            color: var(--primary-color) !important;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color) !important;
+            color: #fff !important;
+        }
+
+        .progress-bar.bg-primary {
+            background-color: var(--primary-color) !important;
+        }
+
+        .service-icon.bg-primary {
+            background-color: var(--primary-color) !important;
+        }
+
+        section {
+            background-color: var(--primary-light);
+            padding: 80px 0;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            color: #333;
+        }
+
+        .navbar .nav-link.active {
+            color: var(--primary-color) !important;
+        }
+
+        /* SOLO PARA LA IMAGEN DE SOBRE MI */
+        #about img {
+            width: 70%;
+            display: block;
+            margin: auto;
+            border-radius: 65%;
+        }
+    </style>
+</head>
+
+<body data-spy="scroll" data-target=".navbar" data-offset="51">
+
+    <!-- Navbar -->
+    <nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-light navbar-light py-3 px-lg-5">
+        <a href="#" class="navbar-brand">
+            <h1 class="m-0 display-5"><span class="text-primary">My</span>Portafolio</h1>
+        </a>
+        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse px-lg-3" id="navbarCollapse">
+            <div class="navbar-nav m-auto py-0">
+                <a href="#home" class="nav-item nav-link active">Inicio</a>
+                <a href="#about" class="nav-item nav-link">Sobre mi</a>
+                <a href="#service" class="nav-item nav-link">Servicio</a>
+                <a href="#portfolio" class="nav-item nav-link">Portafolio</a>
+                <a href="#blog" class="nav-item nav-link">Blog</a>
+                <a href="#contact" class="nav-item nav-link">Contacto</a>
+            </div>
+            <a href="#" class="btn btn-outline-primary d-none d-lg-block">Regresar</a>
+        </div>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="d-flex align-items-center" style="min-height: 100vh;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 pb-5 pb-lg-0">
+                    <img class="img-fluid rounded-circle shadow-sm" src="yo.jpeg" alt="Profile">
+                </div>
+                <div class="col-lg-7 text-center text-lg-left">
+                    <h3 class="text-dark">Soy</h3>
+                    <h1 class="display-3 text-primary mb-3">Fabiola Nava</h1>
+                    <h4 class="text-dark mb-3">Desarrolladora de Apps</h4>
+                    <a href="#" class="btn btn-outline-dark mr-3">Contáctame</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="text-primary">Sobre mi </h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-5">
+                    <img class="img-fluid rounded" src="yo2.jpeg" alt="About">
+                </div>
+                <div class="col-lg-7">
+                    <p>Soy diseñadora de aplicaciones enfocada en crear interfaces atractivas, intuitivas y funcionales. Me especializo en transformar ideas en experiencias digitales claras y agradables para el usuario, cuidando cada detalle visual y la usabilidad. Disfruto diseñar aplicaciones que no solo se vean bien, sino que también sean fáciles de usar, accesibles y eficientes, aportando valor tanto al usuario como al proyecto.</p>
+                    <div class="row mb-3">
+                        <div class="col-sm-6 py-2"><strong>Nombre:</strong> Fabiola Nava</div>
+                        <div class="col-sm-6 py-2"><strong>Experiencia:</strong>3 años</div>
+                        <div class="col-sm-6 py-2"><strong>Telefono:</strong> 5539779107</div>
+                        <div class="col-sm-6 py-2"><strong>Correo:</strong> fabiola.nava.291809@gmail.com</div>
+                    </div>
+                    <a href="#" class="btn btn-outline-primary">Siguiente</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="service">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="text-primary">Servicios</h1>
+                <p>Lo que ofrezco</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4 text-center mb-4">
+                    <div class="service-icon bg-primary text-white rounded-circle mb-3">
+                        <i class="fas fa-laptop-code fa-2x"></i>
+                    </div>
+                    <h5>Desarrollo Web</h5>
+                    <p>Me especializo en el desarrollo de sitios web responsivos y modernos.</p>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="service-icon bg-primary text-white rounded-circle mb-3">
+                        <i class="fas fa-paint-brush fa-2x"></i>
+                    </div>
+                    <h5>Diseño UI/UX</h5>
+                    <p>Creo interfaces atractivas e intuitivas para aplicaciones.</p>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="service-icon bg-primary text-white rounded-circle mb-3">
+                        <i class="fas fa-mobile-alt fa-2x"></i>
+                    </div>
+                    <h5>Desarrollo de Apps</h5>
+                    <p>Desarrollo aplicaciones móviles con buen diseño.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="text-primary">Portafolio</h1>
+                <p>Algunos de mis trabajos recientes</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <img class="img-fluid rounded" src="img/portfolio-1.jpg" alt="">
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img class="img-fluid rounded" src="img/portfolio-2.jpg" alt="">
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img class="img-fluid rounded" src="img/portfolio-3.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="text-primary">Blog</h1>
+                <p>Últimas noticias y artículos</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="img/blog-1.jpg" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">La importancia del diseño</h5>
+                            <p class="card-text">El diseño de una aplicación es fundamental.</p>
+                            <a href="#" class="btn btn-outline-primary">Leer mas</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="img/blog-2.jpg" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Experiencia del usuario</h5>
+                            <p class="card-text">Una app bien diseñada permite encontrar lo que se busca.</p>
+                            <a href="#" class="btn btn-outline-primary">Leer mas</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <img src="img/blog-3.jpg" class="card-img-top">
+                        <div class="card-body">
+                            <h5 class="card-title">Colores en una app</h5>
+                            <p class="card-text">Los colores influyen en el diseño de una app.</p>
+                            <a href="#" class="btn btn-outline-primary">Leer mas</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="text-primary">Contacto</h1>
+                <p>Comunicate conmigo</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <form>
+                        <input type="text" class="form-control mb-3" placeholder="Tu nombre">
+                        <input type="email" class="form-control mb-3" placeholder="Tu correo">
+                        <textarea class="form-control mb-3" rows="5" placeholder="Asunto"></textarea>
+                        <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                    </form>
+                </div>
+                <div class="col-md-6">
+                    <p><strong>Correo:</strong> fabiola.nava.291809@gmail.com</p>
+                    <p><strong>Telefono:</strong> 5539779107</p>
+                    <p><strong>Direccion:</strong> CDMX</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white text-center py-4">
+        <p>&copy; 2026 FreeFolio. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
